@@ -58,4 +58,4 @@ To deliver a **data-driven monitoring tool** that enables hospital teams to:
 ---
 
 ## 5. Screenshots / Demos  
-*(Add dashboard screenshots here: Overview panel, KPIs, patient demographics, waiting time visuals, and satisfaction scores.)*  
+(https://github.com/Skhanna-333/Hospital-Emergency-Room-Dashboard/blob/main/Snapshot%20of%20the%20dashboard.png)
