@@ -58,4 +58,5 @@ To deliver a **data-driven monitoring tool** that enables hospital teams to:
 ---
 
 ## 5. Screenshots / Demos  
-(https://github.com/Skhanna-333/Hospital-Emergency-Room-Dashboard/blob/main/Snapshot%20of%20the%20dashboard.png)
+<img width="1780" height="802" alt="Snapshot of the dashboard" src="https://github.com/user-attachments/assets/eb3a25dd-ddbf-43a1-be1b-11e9af63c198" />
+
