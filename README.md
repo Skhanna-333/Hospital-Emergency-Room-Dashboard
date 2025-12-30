@@ -1,10 +1,10 @@
-## 1. Project Title / Headline  
+## 1. Project Title  
 🏥 **Hospital Emergency Care Dashboard: Real-Time Patient Insights**  
 An interactive Excel dashboard designed to track **9,200+ emergency visits**, admissions, waiting times, and patient satisfaction—giving hospital teams the data they need to act faster and smarter.  
 
 ---
 
-## 2. Short Description / Purpose  
+## 2. Purpose  
 The **Hospital Emergency Care Dashboard** gives a clear snapshot of real-time patient activity inside the emergency department. It draws insights from **9,200+ patient visits**, breaking them down by **age groups, gender, and admission status**. The dashboard surfaces metrics such as **4,600+ admissions**, **average patient waiting times**, and **satisfaction scores** to highlight how the hospital is performing. Built with Excel’s Power Query and Power Pivot, it empowers healthcare teams to spot bottlenecks faster, allocate resources smarter, and improve the overall patient experience when every second counts.  
 
 ---
