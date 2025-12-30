@@ -1,5 +1,5 @@
 ## 1. Project Title  
-🏥 **Hospital Emergency Care Dashboard: Real-Time Patient Insights**  
+🏥 **Hospital Emergency Room Dashboard: Real-Time Patient Insights**  
 An interactive Excel dashboard designed to track **9,200+ emergency visits**, admissions, waiting times, and patient satisfaction—giving hospital teams the data they need to act faster and smarter.  
 
 ---
